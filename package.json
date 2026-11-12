@@ -1,0 +1,10 @@
+{
+  "name": "ev-charging-station-finder",
+  "private": true,
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "web": "npm run dev --workspace @ev-finder/web",
+    "mobile": "npm run start --workspace @ev-finder/mobile",
+    "test": "npm run test --workspace @ev-finder/shared"
+  }
+}
